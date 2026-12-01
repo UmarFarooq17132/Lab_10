@@ -1,0 +1,20 @@
+Six candidate models and their validation F1-scores:
+  KNN (n_neighbors=3): Validation F1 = 0.149
+  KNN (n_neighbors=5): Validation F1 = 0.092
+  KNN (n_neighbors=9): Validation F1 = 0.052
+  Decision Tree (max_depth=3): Validation F1 = 0.034
+  Decision Tree (max_depth=5): Validation F1 = 0.067
+  Decision Tree (max_depth=8): Validation F1 = 0.115
+
+Chosen classifier and setting: KNN with n_neighbors=3 (Validation F1 = 0.149)
+
+Final test evaluation (chosen pipeline only):
+Confusion matrix:
+[[779  22]
+ [ 91  13]]
+Precision: 0.371
+Recall: 0.125
+F1-score: 0.187
+ROC-AUC: 0.583
+
+Conclusion on false negatives and recall: Because term deposit subscribers ('yes') are a minority class, false negatives occur when potential subscribers are overlooked and recall measures how many true subscribers the model successfully captures. Low recall means many interested customers are missed during campaign targeting, so balancing recall and precision via F1-score helps avoid losing viable leads without flooding outreach with non-subscribers.
